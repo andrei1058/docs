@@ -18,7 +18,6 @@ If you have issues with the addon, it will probably be better to go to any suppo
 - [Cosmetics - 300+ In-built cosmetics, custom cosmetics, custom rarities, multifunctional, packet-based and more](https://polymart.org/resource/1619/) - by Mher
 - [Private Games - Create private games and play with friends](https://polymart.org/resource/1620/) - by Mher
 - [LuckyBlock NTD - Add LuckyBlocks to your ingame spawners](https://www.spigotmc.org/resources/94872/) - by danirod12
-- [DiscordStats for BedWars1058 - Get the stats of your players on discord!](https://polymart.org/resource/1889/) - by STN-Studios
 - [Quests - A powerful quest system based for BedWars1058.](https://polymart.org/resource/1802) - by reussy
 - [Spectator Options - Add useful settings for spectators!](https://polymart.org/resource/1916/) - by CubeCrafter72
 
@@ -35,7 +34,6 @@ If you have issues with the addon, it will probably be better to go to any suppo
 - [Reward Commands - Execute commands in certain moments of the game](https://www.spigotmc.org/resources/55381/) - by andrei1058
 - [Pop-up Towers - Adds an animated pop-up tower to BedWars1058!](https://www.spigotmc.org/resources/83661/) - by KimoVoidDSGN
 - [Generator Split - Lightweight addon to split generator items on teams!](https://www.spigotmc.org/resources/83883/) - by KimoVoidDSGN
-- [Discord Stats | Corebot Addon - Spice up your discord server with Minecraft Bedwars Stats & Leaderboards on Discord.](https://builtbybit.com/resources/20403/) - by Zorino
 - [Golden GG - Add a color when a player writes gg when winning a game.](https://www.spigotmc.org/resources/95321/) - by STN-Studios
 - [Winstreak - Streak system for BedWars players.](https://polymart.org/resource/1871) - by reussy
 - [CloudNet Support Addon.](https://www.spigotmc.org/resources/100041/) - by savalet
@@ -63,7 +61,6 @@ If you have issues with the addon, it will probably be better to go to any suppo
 - [BossBar - A Bossbar Addon for BedWars1058.](https://polymart.org/resource/2881/) - by NotLew_x
 - [AdventureMode - Gamemode change utility for BedWars1058](https://polymart.org/resource/3296/) - by NotLew_x
 - [BedSteal - New Gamemode for BedWars1058](https://polymart.org/resource/3575/) - by Endern, Zuyte and smaks
-- [DiscordUtils  - Get Bedwars stats on your discord!](https://www.spigotmc.org/resources/discordutils.107771/) - by RRS
 
 ## Pre-made Setups
 
@@ -71,7 +68,6 @@ You can download some Pre-made Setups from here.
 
 ### Premium Setups
 - by Adi100 - [BEDWARS SETUP ✨Generator Upgrade | Afk System | Custom Menus | NPCs](https://builtbybit.com/resources/12378/)
-- by Ruben_Artz - [BEDWARS + DISCORD BOT](https://polymart.org/resource/544/)
 - by DyeEarth - [❄️ Premade Bedwars - Setups](https://polymart.org/resource/1679/)
 - by Shanvir - [⚔ BEDWARS SETUP ⚔](https://polymart.org/resource/2913/)
 - by ArrowTan - [Modern 1.20.4 Bedwars Setup](https://builtbybit.com/resources/bedwars-setup-modern-minigame-series.74829/)

@@ -74,7 +74,7 @@ The plugin automatically adapts to the player's language.
 
 ### Web Events & External Integration
 For advanced networks, SkyGiants1058 can stream live game events to external services:
-- **Redis & RabbitMQ**: Stream kills, wins, and game status changes to external dashboards or Discord bots.
+- **Redis & RabbitMQ**: Stream kills, wins, and game status changes to external dashboards or messaging integrations.
 
 ### Performance & Compatibility
 - **Arena Resets**: Lightweight and fast arena reset system.
