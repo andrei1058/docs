@@ -34,5 +34,5 @@ Note: If you are running a 1.8 server you might have to disable use-native-trans
 ### I am stuck at spawn when joining the lobby.
 Since 1.17 minecraft has changed the void height and because of the void-tp feature in BedWars lobbies and arenas it will check if your Y-level is smaller than 0. To change this search for `lobby-settings` and change `void-height` to the appropriate level for your server version. You can also completely disable the void-tp feature.
 
-### Discord
-Couldn't find an answer? Join my <a href= "https://discord.gg/XdJfN2X"><img src="https://discordapp.com/api/guilds/201345265821679617/widget.png"/></a>
+### Contact
+Couldn't find an answer? Open a [GitHub ticket](https://github.com/andrei1058/docs/issues) or email [andrew.dascalu@gmail.com](mailto:andrew.dascalu@gmail.com).

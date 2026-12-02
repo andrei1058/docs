@@ -125,8 +125,12 @@ const config = {
             title: 'Community',
             items: [
               {
-                label: 'Discord',
-                href: 'https://discord.com/invite/XdJfN2X',
+                label: 'GitHub Issues',
+                href: 'https://github.com/andrei1058/docs/issues',
+              },
+              {
+                label: 'Email',
+                href: 'mailto:andrew.dascalu@gmail.com',
               },
             ],
           },
